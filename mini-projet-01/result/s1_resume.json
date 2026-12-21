@@ -1,0 +1,18 @@
+{
+  "n": 891,
+  "rejets": 0,
+  "trous": {
+    "Age": 177,
+    "Cabin": 687,
+    "Embarked": 2
+  },
+  "taux_sexe": {
+    "female": 0.742,
+    "male": 0.189
+  },
+  "taux_classe": {
+    "1": 0.63,
+    "2": 0.473,
+    "3": 0.242
+  }
+}
